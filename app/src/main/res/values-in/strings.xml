@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SEA MUSIC</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_songs">Lagu</string>
+    <string name="nav_albums">Album</string>
+    <string name="nav_playlists">Daftar Putar</string>
+    <string name="nav_search">Cari</string>
+
+    <!-- Screens -->
+    <string name="title_artists">Artis</string>
+    <string name="title_settings">Pengaturan</string>
+    <string name="title_liked_songs">Lagu disukai</string>
+    <string name="title_now_playing">Sedang diputar</string>
+
+    <!-- Actions -->
+    <string name="action_back">Kembali</string>
+    <string name="action_more">Opsi lainnya</string>
+    <string name="action_rescan">Pindai ulang pustaka</string>
+    <string name="action_sort">Urutkan</string>
+    <string name="action_create_playlist">Daftar putar baru</string>
+    <string name="action_create">Buat</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_rename">Ubah nama</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_like">Sukai</string>
+    <string name="action_unlike">Hapus dari lagu disukai</string>
+    <string name="action_go_to_album">Buka album</string>
+    <string name="action_go_to_artist">Buka artis</string>
+    <string name="action_remove_from_playlist">Hapus dari daftar putar</string>
+    <string name="action_play_next">Putar berikutnya</string>
+    <string name="action_add_to_queue">Tambah ke antrean</string>
+    <string name="action_remove_from_queue">Hapus dari antrean</string>
+    <string name="action_share">Bagikan</string>
+    <string name="action_add_songs">Tambah lagu</string>
+    <string name="action_add_to_playlist">Tambah ke daftar putar</string>
+
+    <!-- Queue -->
+    <string name="queue_title">Berikutnya</string>
+    <string name="queue_reorder">Ubah urutan</string>
+
+    <!-- Playback -->
+    <string name="playback_play">Putar</string>
+    <string name="quality_hi_res">Hi-Res</string>
+    <string name="quality_lossless">Lossless</string>
+    <string name="quality_lossy">Lossy</string>
+    <string name="playback_pause">Jeda</string>
+    <string name="playback_next">Lagu berikutnya</string>
+    <string name="playback_previous">Lagu sebelumnya</string>
+    <string name="playback_shuffle_on">Aktifkan acak</string>
+    <string name="playback_shuffle_off">Matikan acak</string>
+    <string name="playback_repeat_off">Matikan pengulangan</string>
+    <string name="playback_repeat_all">Ulang semua</string>
+    <string name="playback_repeat_one">Ulang satu</string>
+    <string name="playback_nothing_playing">Tidak ada yang diputar</string>
+
+    <!-- Lyrics -->
+    <string name="lyrics_title">Lirik</string>
+    <string name="lyrics_empty_title">Lirik tidak ditemukan</string>
+    <string name="lyrics_empty_body">Lirik untuk lagu ini belum tersedia. Periksa koneksi lalu coba lagi.</string>
+    <string name="lyrics_instrumental_title">Instrumental</string>
+    <string name="lyrics_instrumental_body">Lagu ini tidak memiliki lirik.</string>
+    <string name="lyrics_plain_label">Lirik tanpa sinkronisasi</string>
+    <string name="lyrics_search_synced">Cari versi tersinkron</string>
+    <string name="lyrics_retry">Coba lagi</string>
+
+    <!-- Permissions -->
+    <string name="permission_title">Musik kamu tetap di HP ini</string>
+    <string name="permission_body">SEA MUSIC membaca file audio di HP ini untuk menyusun pustaka kamu. Tidak ada yang diunggah dan tidak ada yang diubah.</string>
+    <string name="permission_action">Izinkan akses</string>
+    <string name="permission_denied_title">Akses diperlukan</string>
+    <string name="permission_denied_body">Tanpa akses audio, SEA MUSIC tidak bisa melihat musik di HP ini. Kamu bisa memberikannya lewat pengaturan sistem.</string>
+    <string name="permission_open_settings">Buka pengaturan</string>
+
+    <!-- Library -->
+    <string name="library_scanning">Memeriksa pustaka kamu…</string>
+    <string name="library_last_scan_failed">Pustaka gagal dibaca. Coba pindai ulang.</string>
+    <string name="label_quick_access">Akses cepat</string>
+    <string name="label_recent_albums">Album baru ditambahkan</string>
+    <string name="label_recently_added">Baru ditambahkan</string>
+    <string name="home_spotlight">Baru di pustaka kamu</string>
+    <string name="home_play_all">Putar semua</string>
+    <string name="back_press_again">Ketuk sekali lagi untuk keluar</string>
+    <string name="greeting_morning">Selamat pagi</string>
+    <string name="greeting_afternoon">Selamat siang</string>
+    <string name="greeting_evening">Selamat sore</string>
+    <string name="greeting_night">Selamat malam</string>
+    <string name="unknown_artist">Artis tidak dikenal</string>
+    <string name="unknown_album">Album tidak dikenal</string>
+
+    <!-- Personal home &amp; recap -->
+    <string name="label_continue_listening">Lanjutkan mendengarkan</string>
+    <string name="label_on_repeat">Sering diputar</string>
+    <string name="title_recap">Rekap mendengarkan</string>
+    <string name="recap_range_week">7 hari terakhir</string>
+    <string name="recap_range_month">30 hari terakhir</string>
+    <string name="recap_range_all_time">Semua waktu</string>
+    <string name="recap_sort_time">Waktu</string>
+    <string name="recap_sort_plays">Jumlah putar</string>
+    <string name="recap_stat_listened_time">Waktu mendengarkan</string>
+    <string name="recap_stat_minutes">Menit</string>
+    <string name="recap_stat_plays">Diputar</string>
+    <string name="recap_stat_tracks">Lagu</string>
+    <string name="recap_stat_artists">Artis</string>
+    <string name="recap_top_songs">Lagu teratas</string>
+    <string name="recap_top_artists">Artis teratas</string>
+    <string name="recap_top_albums">Album teratas</string>
+    <string name="recap_least_listened">Jarang didengar</string>
+    <string name="recap_daily_activity">Aktivitas harian</string>
+    <string name="recap_busiest_day">Hari tersibuk: %1$s (%2$s)</string>
+    <string name="recap_empty_title">Belum ada data</string>
+    <string name="recap_empty_body">Putar musik dan statistik mendengarkan kamu akan muncul di sini.</string>
+    <string name="settings_data">Data</string>
+    <string name="settings_clear_recap">Hapus riwayat rekap</string>
+    <string name="settings_clear_recap_subtitle">Hapus semua data dan statistik mendengarkan</string>
+    <string name="settings_clear_recap_confirm_title">Hapus riwayat rekap?</string>
+    <string name="settings_clear_recap_confirm_message">Semua riwayat dan statistik mendengarkan akan dihapus secara permanen. Tindakan ini tidak dapat dibatalkan.</string>
+    <string name="settings_clear_recap_done">Riwayat rekap berhasil dihapus</string>
+
+    <!-- Sorting -->
+    <string name="sort_title">Judul</string>
+    <string name="sort_artist">Artis</string>
+    <string name="sort_album">Album</string>
+    <string name="sort_date_added">Tanggal ditambahkan</string>
+    <string name="sort_duration">Durasi</string>
+
+    <!-- Search -->
+    <string name="search_hint">Lagu, artis, album</string>
+    <string name="search_clear">Hapus pencarian</string>
+    <string name="search_prompt_title">Cari di pustaka kamu</string>
+    <string name="search_prompt_body">Temukan lagu, artis, atau album berdasarkan nama.</string>
+    <string name="search_empty_title">Tidak ada kecocokan</string>
+    <string name="search_empty_body">Tidak ada di pustaka kamu yang cocok dengan “%1$s”.</string>
+
+    <!-- Playlists -->
+    <string name="playlist_name_hint">Nama daftar putar</string>
+    <string name="playlist_empty_title">Belum ada isi</string>
+    <string name="playlist_empty_body">Lagu yang kamu tambahkan ke daftar putar ini akan muncul di sini.</string>
+    <string name="playlist_delete_title">Hapus daftar putar?</string>
+    <string name="playlist_delete_body">“%1$s” akan dihapus dari pustaka kamu. File audionya tidak tersentuh.</string>
+    <string name="playlists_empty_title">Belum ada daftar putar</string>
+    <string name="playlists_empty_body">Buat daftar putar untuk mengumpulkan lagu yang ingin kamu simpan bersama.</string>
+    <string name="song_picker_search">Cari lagu</string>
+    <string name="song_picker_empty">Tidak ada lagu ditemukan</string>
+    <string name="song_picker_already">Sudah ada di daftar putar ini</string>
+    <string name="song_picker_confirm">Tambah (%1$d)</string>
+    <string name="playlist_picker_empty">Belum ada daftar putar. Buat satu untuk menambahkan lagu ini.</string>
+    <string name="playlist_added">Ditambahkan</string>
+
+    <!-- Empty states -->
+    <string name="empty_library_title">Pustaka kamu masih kosong</string>
+    <string name="empty_library_body">Pindai HP ini untuk menemukan musik yang tersimpan di dalamnya.</string>
+    <string name="liked_empty_title">Belum ada lagu disukai</string>
+    <string name="liked_empty_body">Ketuk ikon hati pada lagu mana pun, lagu itu akan terkumpul di sini.</string>
+    <string name="album_empty_title">Album ini tidak punya lagu yang bisa diputar</string>
+    <string name="albums_empty_title">Album tidak ditemukan</string>
+    <string name="albums_empty_body">Lagu tanpa informasi album tetap muncul di bagian Lagu.</string>
+    <string name="artists_empty_title">Artis tidak ditemukan</string>
+    <string name="artists_empty_body">Lagu tanpa informasi artis tetap muncul di bagian Lagu.</string>
+
+    <!-- Counts -->
+    <plurals name="song_count">
+        <item quantity="other">%1$d lagu</item>
+    </plurals>
+    <plurals name="album_count">
+        <item quantity="other">%1$d album</item>
+    </plurals>
+    <plurals name="artist_count">
+        <item quantity="other">%1$d artis</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%1$d jam</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%1$d mnt</item>
+    </plurals>
+    <string name="meta_separator"> · </string>
+    <string name="meta_year_and_songs">%1$d · %2$s</string>
+
+    <!-- Settings -->
+    <string name="settings_open">Pengaturan</string>
+    <string name="settings_general">Umum</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="language_system">Sistem</string>
+    <string name="language_english">Inggris</string>
+    <string name="language_indonesian">Indonesia</string>
+    <string name="settings_appearance">Tampilan</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_subtitle">Pilih tampilan SEA MUSIC</string>
+    <string name="settings_dynamic_color">Warna dinamis</string>
+    <string name="settings_dynamic_color_subtitle">Ikuti palet wallpaper sistem</string>
+    <string name="settings_accent">Warna aksen</string>
+    <string name="settings_tinted_player">Sinkronkan Tema dengan Sampul Album</string>
+    <string name="settings_tinted_player_subtitle">Warna Now Playing mengikuti sampul lagu yang sedang diputar</string>
+    <string name="settings_accent_follows_album_art">Aksen Mengikuti Sampul</string>
+    <string name="settings_accent_follows_album_art_subtitle">Seekbar dan tombol di Now Playing memakai warna sampul</string>
+    <string name="settings_playback">Pemutaran</string>
+    <string name="settings_gapless">Pemutaran tanpa jeda</string>
+    <string name="settings_gapless_subtitle">Sambungkan akhir lagu ke lagu berikutnya</string>
+    <string name="settings_crossfade">Crossfade Antar Lagu</string>
+    <string name="settings_crossfade_off">Mati</string>
+    <string name="settings_crossfade_subtitle">Lagu memudar halus ke lagu berikutnya</string>
+    <string name="settings_seconds">%1$d dtk</string>
+    <string name="settings_minutes">%1$d mnt</string>
+    <string name="settings_resume_headset">Lanjutkan saat headset tersambung</string>
+    <string name="settings_resume_headset_subtitle">Mulai memutar lagi saat headphone dicolokkan</string>
+    <string name="settings_default_shuffle">Acak secara bawaan</string>
+    <string name="settings_default_shuffle_subtitle">Mulai antrean baru dalam mode acak</string>
+    <string name="settings_default_repeat">Mode ulang bawaan</string>
+
+    <string name="settings_library">Pustaka</string>
+    <string name="settings_folders">Folder</string>
+    <string name="settings_folders_all">Semua folder disertakan</string>
+    <string name="settings_folders_excluded">%1$d folder dikecualikan</string>
+    <string name="settings_folders_empty">Belum ada folder yang dipilih.</string>
+    <string name="settings_min_length">Panjang lagu minimum</string>
+    <string name="settings_min_length_subtitle">Sembunyikan lagu yang sangat pendek dari pustaka</string>
+    <string name="settings_min_length_off">Mati</string>
+    <string name="settings_hidden_folders">Tampilkan folder tersembunyi</string>
+    <string name="settings_hidden_folders_subtitle">Sertakan folder yang namanya diawali titik</string>
+    <string name="settings_default_sort">Urutan bawaan</string>
+    <string name="settings_rescan">Pindai ulang pustaka</string>
+    <string name="settings_rescan_subtitle">Cari file audio yang baru atau sudah dihapus</string>
+    <string name="settings_music_folders">Folder musik</string>
+    <string name="settings_music_folders_subtitle">Pilih folder yang diperiksa SEA MUSIC</string>
+    <string name="settings_music_folders_all">Semua folder</string>
+    <string name="settings_music_folders_count">%1$d folder dipilih</string>
+    <string name="settings_music_folders_empty">Memeriksa semua folder di HP ini.</string>
+    <string name="settings_music_folders_add">Tambah folder</string>
+
+    <!-- Song info & metadata -->
+    <string name="song_info_title">Info lagu</string>
+    <string name="song_info_folder">Folder</string>
+    <string name="song_info_file">File</string>
+    <string name="song_info_format">Format</string>
+    <string name="song_info_codec">Codec</string>
+    <string name="song_info_bit_depth">Bit Depth</string>
+    <string name="song_info_sample_rate">Sample Rate</string>
+    <string name="song_info_channels">Saluran</string>
+    <string name="song_info_channels_mono">Mono</string>
+    <string name="song_info_channels_stereo">Stereo</string>
+    <string name="song_info_channels_n">%1$d saluran</string>
+    <string name="song_info_bitrate">Bitrate</string>
+    <string name="song_info_average_suffix"> (rata-rata)</string>
+    <string name="song_info_duration">Durasi</string>
+    <string name="song_info_size">Ukuran File</string>
+    <string name="song_info_genre">Genre</string>
+    <string name="song_info_year">Tahun</string>
+    <string name="song_info_track">Nomor Lagu</string>
+    <string name="song_info_unknown">Tidak diketahui</string>
+    <string name="song_info_quality_hires">Hi-Res Lossless</string>
+    <string name="song_info_section_details">DETAIL LAGU</string>
+    <string name="song_info_section_quality">KUALITAS AUDIO</string>
+    <string name="song_info_section_location">LOKASI FILE</string>
+    <string name="song_info_location_copied">Lokasi file disalin</string>
+    <string name="song_info_edit">Ubah tag</string>
+    <string name="song_info_edit_hint">Perbaiki tag agar sampul dan lirik lebih mudah ditemukan. File audionya tidak diubah.</string>
+    <string name="song_info_field_title">Judul</string>
+    <string name="song_info_field_artist">Artis</string>
+    <string name="song_info_field_album">Album</string>
+
+    <string name="settings_lyrics">Lirik</string>
+    <string name="settings_online_lyrics">Pencarian online</string>
+    <string name="settings_online_lyrics_subtitle">Ambil lirik yang belum ada dari LRCLIB</string>
+    <string name="settings_prefer_synced">Utamakan lirik tersinkron</string>
+    <string name="settings_prefer_synced_subtitle">Gunakan lirik tersinkron waktu bila tersedia</string>
+    <string name="settings_lyrics_text_size">Ukuran teks</string>
+
+    <string name="settings_artwork">Sampul</string>
+    <string name="settings_online_artwork">Pencarian online</string>
+    <string name="settings_online_artwork_subtitle">Cari sampul yang belum ada dari iTunes, Deezer, dan MusicBrainz</string>
+    <string name="settings_wifi_only">Hanya Wi-Fi</string>
+    <string name="settings_wifi_only_subtitle">Unduh sampul hanya di jaringan tanpa batas</string>
+
+    <string name="settings_storage">Penyimpanan dan data</string>
+    <string name="settings_export">Ekspor daftar putar</string>
+    <string name="settings_export_subtitle">Simpan daftar putar kamu ke file JSON</string>
+    <string name="settings_export_filename">sea-music-playlists.json</string>
+    <string name="settings_import">Impor daftar putar</string>
+    <string name="settings_import_subtitle">Pulihkan daftar putar dari file JSON</string>
+
+    <string name="settings_about">Tentang</string>
+    <string name="settings_version">Versi</string>
+    <string name="settings_licenses">Lisensi</string>
+    <string name="settings_licenses_subtitle">Sumber terbuka dan sumber data</string>
+    <string name="settings_licenses_intro">SEA MUSIC dibangun di atas perangkat lunak sumber terbuka dan sumber data gratis yang tanpa kunci.</string>
+    <string name="settings_about_body">SEA MUSIC memutar file audio yang tersimpan di HP ini. Tidak ada yang diunggah, tidak ada yang diubah, dan tidak perlu akun.</string>
+
+    <string name="license_lrclib">Basis data lirik komunitas. Lirik tersinkron dan biasa, diambil sesuai permintaan.</string>
+    <string name="license_itunes">Pencarian sampul album. Sampul hanya dipakai untuk identifikasi.</string>
+    <string name="license_deezer">Pencarian gambar album dan artis.</string>
+    <string name="license_musicbrainz">Ensiklopedia musik terbuka dan arsip sampul.</string>
+    <string name="license_fonts">Dipasang di bawah Lisensi Font Terbuka SIL.</string>
+
+    <string name="settings_export_done">Mengekspor %1$d daftar putar</string>
+    <string name="settings_import_done">Mengimpor %1$d daftar putar · %2$d lagu</string>
+    <string name="settings_action_failed">Terjadi kesalahan. Silakan coba lagi.</string>
+    <string name="settings_rescan_started">Memindai ulang pustaka kamu…</string>
+
+    <!-- Theme options -->
+    <string name="theme_system">Sistem</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="theme_amoled">AMOLED</string>
+
+    <!-- Repeat options -->
+    <string name="repeat_off">Mati</string>
+    <string name="repeat_all">Semua</string>
+    <string name="repeat_one">Satu</string>
+
+    <!-- Misc actions -->
+    <string name="action_done">Selesai</string>
+    <string name="action_close">Tutup</string>
+    <string name="action_remove">Hapus</string>
+
+    <!-- Sleep timer -->
+    <string name="sleep_timer">Timer tidur</string>
+    <string name="sleep_timer_title">Timer tidur</string>
+    <string name="sleep_timer_pauses_in">Berhenti dalam %1$s</string>
+    <string name="sleep_timer_cancel">Batalkan timer</string>
+    <string name="sleep_timer_turn_off">Matikan timer</string>
+    <string name="sleep_timer_active">Timer tidur aktif, %1$s</string>
+    <string name="sleep_timer_one_hour">1 jam</string>
+    <plurals name="sleep_timer_minutes">
+        <item quantity="other">%d menit</item>
+    </plurals>
+    <string name="sleep_timer_hint">Pemutaran berhenti saat waktu habis.</string>
+
+    <!-- Equalizer -->
+    <string name="equalizer">Equalizer</string>
+    <string name="equalizer_title">Equalizer</string>
+    <string name="equalizer_enable">Aktifkan equalizer</string>
+    <string name="equalizer_reset">Atur ulang band</string>
+    <string name="equalizer_active">Aktif</string>
+    <string name="equalizer_hint">Band hanya berlaku saat memutar.</string>
+
+    <!-- DAC simulator -->
+    <string name="dac_preset_title">Simulator DAC</string>
+    <string name="dac_preset_hint">Membentuk suara keluaran seperti konverter kelas atas. Hanya berlaku saat memutar.</string>
+    <string name="dac_simulator_desc">Tambahkan karakter suara ala DAC high-end ke musik kamu. Hanya aktif kalau DAC eksternal terpasang.</string>
+    <string name="dac_simulator_footnote">Ini simulasi karakter lewat pengolahan sinyal, bukan pengganti DAC sungguhan.</string>
+    <string name="dac_status_none">Belum ada DAC. Colok DAC USB-C kamu dulu, simulatornya langsung siap dipakai.</string>
+    <string name="dac_status_connected">Terhubung: %1$s</string>
+    <string name="dac_snackbar_no_dac">Colok DAC eksternal dulu ya</string>
+    <string name="dac_snackbar_unplugged">DAC dicabut, simulator dimatikan</string>
+    <string name="dac_preset_off">Mati</string>
+    <string name="dac_preset_off_desc">Tanpa pewarnaan — sinyal hasil dekode sampai ke perangkat apa adanya.</string>
+    <string name="dac_preset_r2r">R-2R Ladder</string>
+    <string name="dac_preset_r2r_desc">Hangat, padat, dan berisi. Mid terasa lebih manis, dengan sentuhan analog ala DAC R-2R.</string>
+    <string name="dac_preset_tube">Tube Buffer</string>
+    <string name="dac_preset_tube_desc">Lembut dan mengalir. Vokal terasa lebih mulus dengan harmonik tabung yang halus.</string>
+    <string name="dac_preset_tape">Studio Tape</string>
+    <string name="dac_preset_tape_desc">Rasa pita analog: bass lebih menyatu, treble lebih jinak, enak buat sesi dengar panjang.</string>
+    <string name="dac_preset_warm_v">Loudness</string>
+    <string name="dac_preset_warm_v_desc">Bikin musik terasa penuh di volume rendah. Bass dan treble diangkat halus, mid sedikit mundur.</string>
+    <string name="dac_preset_headphone">Crossfeed</string>
+    <string name="dac_preset_headphone_desc">Biar dengarnya tidak capek. Pan kiri-kanan ditarik lebih dekat, kepala terasa lebih lega. Mencampur sedikit kanal kiri dan kanan agar headphone terdengar lebih natural.</string>
+    <string name="dac_preset_flagship">Flagship</string>
+    <string name="dac_preset_flagship_desc">Suara kelas referensi. Bass rapat dan dalam, latar lebih hitam, panggung terasa lebar.</string>
+    <string name="dac_preset_overclock">Overclock</string>
+    <string name="dac_preset_overclock_desc">Dongle USB murah jadi lebih bersemangat. Punch lebih dalam, presence naik, ada sentuhan harmonik analog.</string>
+    <string name="dac_device_connected">Keluaran: %1$s</string>
+    <string name="dac_device_usb_dac">DAC USB</string>
+    <string name="dac_device_none">Tidak ada DAC eksternal — colok dulu untuk mengaktifkan ini</string>
+    <string name="dac_device_requires_dac">Butuh DAC USB. Efek tetap mati sampai DAC tercolok.</string>
+    <string name="lyrics_share_continue">Lanjut (%1$d)</string>
+    <string name="lyrics_share_limit">Maksimal 6 baris</string>
+    <string name="lyric_card_title">Kartu lirik</string>
+    <string name="lyric_card_close">Tutup</string>
+    <string name="lyric_card_share">Bagikan</string>
+    <string name="lyric_card_save">Simpan ke galeri</string>
+    <string name="lyric_card_processing">Membuat kartu…</string>
+    <string name="lyric_card_saved">Tersimpan di galeri</string>
+    <string name="lyric_card_error">Gagal membuat kartu. Coba lagi.</string>
+    <string name="lyric_card_tab_lyrics">Lirik</string>
+    <string name="lyric_card_tab_style">Gaya</string>
+    <string name="lyric_card_tab_text">Teks</string>
+    <string name="lyric_card_tab_display">Tampilan</string>
+    <string name="lyric_card_preset_cover">Warna sampul</string>
+    <string name="lyric_card_preset_dark">Gelap</string>
+    <string name="lyric_card_preset_light">Terang</string>
+    <string name="lyric_card_preset_black">Hitam polos</string>
+    <string name="lyric_card_preset_white">Putih polos</string>
+    <string name="lyric_card_background">Latar</string>
+    <string name="lyric_card_gradient">Gradien</string>
+    <string name="lyric_card_font">Font</string>
+    <string name="lyric_card_font_default">Default</string>
+    <string name="lyric_card_font_serif">Serif</string>
+    <string name="lyric_card_font_mono">Mono</string>
+    <string name="lyric_card_font_cursive">Cursive</string>
+    <string name="lyric_card_bold">Tebal</string>
+    <string name="lyric_card_italic">Miring</string>
+    <string name="lyric_card_size">Ukuran</string>
+    <string name="lyric_card_align">Perataan</string>
+    <string name="lyric_card_align_left">Kiri</string>
+    <string name="lyric_card_align_center">Tengah</string>
+    <string name="lyric_card_align_right">Kanan</string>
+    <string name="lyric_card_line_spacing">Jarak baris</string>
+    <string name="lyric_card_text_color">Warna teks</string>
+    <string name="lyric_card_contrast_warning">Kontras rendah — teks bisa sulit dibaca</string>
+    <string name="lyric_card_show_cover">Sampul</string>
+    <string name="lyric_card_show_title">Judul</string>
+    <string name="lyric_card_show_artist">Artis</string>
+    <string name="lyric_card_show_watermark">Watermark</string>
+    <string name="lyric_card_cover_shape">Bentuk sampul</string>
+    <string name="lyric_card_shape_rounded">Membulat</string>
+    <string name="lyric_card_shape_circle">Lingkaran</string>
+    <string name="lyric_card_shape_square">Kotak</string>
+    <string name="lyric_card_corner_radius">Radius sudut</string>
+    <string name="lyric_card_watermark">SEA MUSIC</string>
+    <string name="lyric_card_selected_count">%1$d dari 6 dipilih</string>
+    <string name="lyric_card_clear_all">Hapus semua</string>
+    <string name="lyric_card_too_many_lines">Kurangi jumlah baris</string>
+    <string name="lyric_card_edit_line">Edit baris</string>
+    <string name="lyric_card_edit_title">Edit lirik</string>
+    <string name="lyric_card_save_edit">Simpan</string>
+    <string name="lyric_card_cancel">Batal</string>
+
+    <!-- Audio output / signal path -->
+    <string name="audio_path_title">Output audio</string>
+    <string name="audio_path_source">Sumber Audio</string>    <string name="audio_path_file">File</string>
+    <string name="audio_path_folder">Folder</string>
+    <string name="audio_path_engine">Mesin</string>
+    <string name="audio_path_player">Pemutar</string>
+    <string name="audio_path_decoder">Decoder</string>
+    <string name="audio_path_float_output">Output float</string>
+    <string name="audio_path_offload">Offload</string>
+    <string name="audio_path_eq">Equalizer</string>
+    <string name="audio_path_eq_active">Aktif</string>
+    <string name="audio_path_dsp">Pengolahan Sinyal</string>    <string name="audio_path_dac_sim">Simulator DAC</string>
+    <string name="audio_path_crossfade">Crossfade Antar Lagu</string>
+    <string name="audio_path_mixer">Mixer Android</string>    <string name="audio_path_output">Output Sinyal</string>    <string name="audio_path_device">Perangkat</string>
+    <string name="audio_path_device_type">Jenis</string>
+    <string name="audio_path_sample_rate">Sample Rate</string>
+    <string name="audio_path_bit">Bit Depth</string>
+    <string name="audio_path_format">Format</string>
+    <string name="audio_path_channels">Saluran</string>
+    <string name="audio_path_enabled">Aktif</string>
+    <string name="audio_path_disabled">Dinonaktifkan</string>
+    <string name="audio_path_none_active">Tidak ada pengolahan sinyal aktif</string>
+    <string name="audio_path_not_playing">Belum memutar</string>
+    <string name="audio_path_unknown">Tidak diketahui</string>
+    <string name="audio_path_verified">Terverifikasi</string>
+    <string name="audio_path_estimate">Perkiraan</string>
+    <string name="audio_path_usb_rates">Rate didukung DAC</string>
+    <string name="audio_path_usb_rates_empty">Tidak dilaporkan oleh perangkat</string>
+    <string name="audio_path_usb_no_resample">Kemungkinan tidak di-resample (perkiraan; tidak bisa diverifikasi dari aplikasi)</string>    <string name="audio_path_usb_resample_warning">Sistem akan me-resample ke rate yang didukung</string>
+    <string name="audio_path_bluetooth_note">Codec tidak dapat dibaca tanpa izin tambahan; umumnya lossy</string>
+    <string name="audio_path_footer">Info berdasarkan yang dilaporkan sistem Android. Sistem dapat mengubah sinyal sebelum sampai ke perangkat.</string>
+    <string name="audio_path_kind_speaker">Speaker</string>
+    <string name="audio_path_kind_wired">Kabel</string>
+    <string name="audio_path_kind_usb">USB</string>
+    <string name="audio_path_kind_bluetooth">Bluetooth</string>
+    <string name="audio_path_kind_other">Lainnya</string>
+    <string name="audio_path_format_pcm">PCM</string>
+    <string name="audio_path_format_float">Float</string>
+    <string name="audio_resample_warning">Resampling: %1$s → %2$s</string>
+    <string name="audio_path_native_rate">Rate native</string>
+    <string name="audio_native_rate">Rate native: %1$s</string>
+    <string name="audio_bit_reduction_warning">Bit depth dikurangi %1$s → %2$s</string>
+
+    <!-- Output rate (DAC simulator) -->
+    <string name="dac_output_rate_title">Rate output</string>
+    <string name="dac_output_rate_original">Asli</string>
+    <string name="dac_output_rate_desc">Mengubah rate sebelum dikirim ke DAC. Tidak menambah detail yang tidak ada di rekaman; efeknya bergantung pada DAC dan filter.</string>
+    <string name="dac_output_rate_device_only">Perangkat ini hanya mendukung %1$s</string>
+    <string name="dac_output_rate_unreported">Dukungan DAC tidak dilaporkan</string>
+    <string name="dac_snackbar_rate_reset">Rate output tidak lagi didukung, kembali ke Asli</string>
+    <string name="dac_snackbar_resampler_off">Resampling dinonaktifkan: perangkat tidak mengejar</string>
+    <string name="audio_path_resample_summary">%1$s → %2$s</string>
+    <string name="audio_path_rate_label">Rate</string>
+</resources>

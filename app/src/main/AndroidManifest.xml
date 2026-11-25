@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+      Audio access is all the app needs to index the library. Android 13
+      replaced the broad storage permission with a scoped, audio-only one, so
+      each is declared for the range of versions it applies to.
+    -->
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+
+    <!--
+      Lyrics and cover art are looked up online when the user allows it, and the
+      connectivity check lets the app skip those calls while offline.
+    -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- The in-app equalizer attaches an AudioEffect to ExoPlayer's session. -->
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+
+    <!--
+      Background playback runs as a mediaPlayback foreground service, so the
+      app needs the service permission pair plus wake-lock (held while the
+      player is active) and notification access for the media controls.
+    -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+    <!--
+      Predictive back is turned off on purpose. With it on, the platform's
+      default predictive animation ran on the back *swipe* and shrank the
+      exiting screen into a rounded card, while the in-app arrow played the
+      app's own popExit transition — two different results for one action. Off,
+      the swipe commits and then plays the same popExit slide the arrow uses, so
+      both ways back look identical. Every in-app BackHandler still works: they
+      go through OnBackPressedDispatcher, which does not depend on this flag.
+    -->
+    <application
+        android:name="com.seamusic.SeaMusicApp"
+        android:allowBackup="true"
+        android:enableOnBackInvokedCallback="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SeaMusic.Starting" >
+        <activity
+            android:name="com.seamusic.MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:launchMode="singleTop"
+            android:theme="@style/Theme.SeaMusic.Starting" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+                <!--
+                     Flags the app as a music player, so the system's "listen to
+                     music" suggestions and media pickers can list it.
+                -->
+                <category android:name="android.intent.category.APP_MUSIC" />
+            </intent-filter>
+
+            <!--
+              Opening an audio file from a file manager (or any other app) offers
+              SEA MUSIC and, when picked, starts the app on that track. "audio/*"
+              covers every audio subtype, and "application/ogg" is included
+              because .ogg files are often typed as a document rather than audio.
+            -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data android:scheme="file" />
+                <data android:scheme="content" />
+                <data android:mimeType="audio/*" />
+                <data android:mimeType="application/ogg" />
+            </intent-filter>
+        </activity>
+
+        <!--
+          The MediaSessionService owns playback, so it keeps running (and its
+          notification alive) after the activity is gone. The intent filter is
+          what lets the system and other media controllers discover it.
+        -->
+        <service
+            android:name="com.seamusic.playback.PlaybackService"
+            android:exported="true"
+            android:foregroundServiceType="mediaPlayback" >
+            <intent-filter>
+                <action android:name="androidx.media3.session.MediaSessionService" />
+            </intent-filter>
+        </service>
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+
+</manifest>

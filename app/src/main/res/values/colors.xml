@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand mark. The launcher background is intentionally near-black so the
+         aqua mark reads as a calm horizon rather than a loud gradient. -->
+    <color name="brand_ink">#0A1622</color>
+    <color name="brand_accent">#3FD9C4</color>
+
+    <color name="ic_launcher_background">#38033F</color>
+
+    <color name="splash_background">#F6F7F9</color>
+    <color name="app_background">#F6F7F9</color>
+</resources>
