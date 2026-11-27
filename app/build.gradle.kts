@@ -9,12 +9,18 @@ plugins {
     alias(libs.plugins.ksp)
 }
 
-// Optional local release signing. Falls back to the debug keystore so that
-// `./gradlew assembleRelease` always produces an installable APK.
-val keystorePropsFile = rootProject.file("keystore.properties")
+// Optional local release signing. Reads storeFile/storePassword/keyAlias/keyPassword
+// from any of the gitignored local property files (keystore.properties,
+// local.properties, gradle.properties). Falls back to the debug keystore so
+// that `./gradlew assembleRelease` always produces an installable APK.
 val keystoreProps = Properties().apply {
-    if (keystorePropsFile.exists()) keystorePropsFile.inputStream().use { load(it) }
+    for (name in listOf("keystore.properties", "local.properties", "gradle.properties")) {
+        val f = rootProject.file(name)
+        if (f.exists()) f.inputStream().use { load(it) }
+    }
 }
+val hasReleaseSigning = listOf("storeFile", "storePassword", "keyAlias", "keyPassword")
+    .all { !keystoreProps.getProperty(it).isNullOrBlank() }
 
 android {
     namespace = "com.seamusic"
@@ -33,12 +39,13 @@ android {
 
     signingConfigs {
         create("release") {
-            if (keystoreProps.isNotEmpty()) {
+            if (hasReleaseSigning) {
                 storeFile = file(keystoreProps.getProperty("storeFile"))
                 storePassword = keystoreProps.getProperty("storePassword")
                 keyAlias = keystoreProps.getProperty("keyAlias")
                 keyPassword = keystoreProps.getProperty("keyPassword")
             } else {
+                println("WARNING: keystore.properties not found or empty; release build will fall back to the debug keystore and is NOT production-signed.")
                 initWith(getByName("debug"))
             }
         }
@@ -53,11 +60,12 @@ android {
         release {
             isMinifyEnabled = true
             isShrinkResources = true
+            isDebuggable = false
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",
             )
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.getByName("release")
         }
     }
 

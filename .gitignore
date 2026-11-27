@@ -14,3 +14,4 @@ keystore.properties
 /app/release
 /app/debug
 /app/build
+/release
